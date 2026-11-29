@@ -1,0 +1,13 @@
+[project]
+name = "flowcover"
+version = "0.1.0"
+description = "Where do conformal streamflow forecast intervals fail? Gauge-level and flow-state coverage on USGS daily data"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=flowcover --cov-report=term-missing --cov-fail-under=90"
+
+[tool.setuptools.packages.find]
+where = ["src"]
